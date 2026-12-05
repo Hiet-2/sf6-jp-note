@@ -215,6 +215,9 @@ mark{background:#ffe08a;color:var(--ink);padding:0 2px;border-radius:3px}
 .tls-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 2px}
 .tl{position:relative;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-width:56px;min-height:52px;padding:6px 10px 5px;border-radius:10px;border:2px solid var(--rule);background:var(--card);color:var(--ink);line-height:1.15;text-align:center}
 .tl b{font-size:17px;font-weight:900;letter-spacing:.02em;white-space:nowrap}
+/* 技のタイルは幅をそろえる（文字だけの札は除く）。長い名前は折り返す */
+.tls-row .tl:not(.k-tx){width:124px;min-width:0;box-sizing:border-box}
+.tls-row .tl:not(.k-tx) b{white-space:normal;word-break:auto-phrase}
 .tl i{font-style:normal;font-family:"JetBrains Mono",monospace;font-size:13px;font-weight:500;color:var(--ink2);margin-top:2px;white-space:nowrap}
 .tl em{position:absolute;top:-9px;right:-6px;font-style:normal;font-size:12px;font-weight:700;line-height:1;padding:3px 5px;border-radius:6px;background:var(--ink);color:var(--paper)}
 .tl em+em{right:auto;left:auto;top:auto;bottom:-9px}
