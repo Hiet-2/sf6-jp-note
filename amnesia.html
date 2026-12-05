@@ -257,8 +257,9 @@ mark{background:#ffe08a;color:var(--ink);padding:0 2px;border-radius:3px}
 .gfl{font-size:15px;font-weight:700;color:var(--ink2);margin-right:2px}
 .gfb{font:inherit;font-size:16px;min-height:40px;padding:6px 11px;border:1px solid var(--ink2);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer}
 .gfb[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.gbs{display:flex;gap:6px;justify-content:flex-end;margin-bottom:4px}
-.gb{font-family:"JetBrains Mono",monospace;font-size:14px;font-weight:700;line-height:1;padding:5px 8px;border-radius:6px;border:1.5px solid}
+.gbs{display:grid;grid-template-columns:56px 46px;gap:6px;justify-content:start;align-self:flex-start;margin-bottom:4px}
+@media (max-width:767px){.gbs{align-self:center;margin-bottom:0}}
+.gb{box-sizing:border-box;height:26px;display:flex;align-items:center;justify-content:center;font-family:"JetBrains Mono",monospace;font-size:14px;font-weight:700;line-height:1;padding:0 4px;border-radius:6px;border:1.5px solid;white-space:nowrap}
 .gb-d{color:#1f5f2c;border-color:#1f5f2c;background:#e6f2e8}.gb-0{color:var(--ink2);border-color:var(--rule);background:transparent}
 .gb-s{color:#fff;border-color:#222;background:#222}
 </style>
