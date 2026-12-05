@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex,nofollow">
 <title>JP 攻略ノート：SA2</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&family=Zen+Old+Mincho:wght@700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{
   --paper:#f4efe6; --paper2:#ebe4d6; --card:#fffdf8; --ink:#1d1b18; --ink2:#4a453d; --rule:#8c8374;
@@ -15,15 +15,15 @@
 }
 *{box-sizing:border-box}
 html{background:var(--paper)}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Gothic New",sans-serif;font-size:18px;line-height:1.7;
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"BIZ UDPGothic",sans-serif;font-size:18px;line-height:1.7;
   word-break:auto-phrase;text-wrap:pretty;
   background-image:repeating-linear-gradient(0deg,transparent 0 33px,rgba(140,131,116,.13) 33px 34px)}
 a{color:var(--jp)}
 :focus-visible{outline:3px solid var(--ink);background:var(--focus)}
 header{border-bottom:3px double var(--ink);background:var(--paper);position:sticky;top:0;z-index:5}
 .hd{max-width:1080px;margin:0 auto;padding:16px 24px 0;display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 24px}
-.logo{font-family:"Zen Old Mincho",serif;font-size:32px;line-height:1.2;margin:0;letter-spacing:.04em}
-.logo small{display:block;font-family:"Zen Kaku Gothic New";font-size:14px;letter-spacing:.1em;color:var(--ink2);font-weight:700}
+.logo{font-family:"BIZ UDPGothic",sans-serif;font-weight:700;font-size:32px;line-height:1.2;margin:0;letter-spacing:.04em}
+.logo small{display:block;font-family:"BIZ UDPGothic",sans-serif;font-size:14px;letter-spacing:.1em;color:var(--ink2);font-weight:700}
 nav{display:flex;gap:4px;margin-left:auto}
 nav a{display:block;padding:10px 18px;text-decoration:none;color:var(--ink);font-weight:700;border:1px solid var(--rule);border-bottom:none;background:var(--paper2);border-radius:8px 8px 0 0;min-height:44px}
 nav a[aria-current=page]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
@@ -34,7 +34,7 @@ nav a[aria-current=page]{background:var(--ink);color:var(--paper);border-color:v
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .whofold{flex-basis:100%} .whofold>summary{display:inline-flex;align-items:center;font-size:16px;padding:6px 14px;border:1px solid var(--rule);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer;min-height:36px;list-style:none} .whofold>summary::-webkit-details-marker{display:none} .whofold>summary::after{content:"▾";margin-left:6px} .whofold[open]>summary::after{content:"▴"} .whofold>.chips{margin-top:8px} #whonow{color:var(--ink2)}
 main{max-width:1080px;margin:0 auto;padding:24px}
-h2{font-family:"Zen Old Mincho",serif;font-size:28px;line-height:1.4;margin:8px 0 16px;text-wrap:balance}
+h2{font-family:"BIZ UDPGothic",sans-serif;font-weight:700;font-size:28px;line-height:1.4;margin:8px 0 16px;text-wrap:balance}
 .lead{color:var(--ink2);margin:0 0 24px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .card{background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:16px 20px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:6px;
@@ -97,13 +97,13 @@ h2{font-family:"Zen Old Mincho",serif;font-size:28px;line-height:1.4;margin:8px 
 .entry{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;align-items:end;background:var(--ink);color:var(--paper);text-decoration:none;border:1px solid var(--ink);border-radius:12px;padding:14px 20px 18px;animation:rise .4s both;transition:transform .15s,box-shadow .15s}
 .entry:hover{transform:translateY(-2px);box-shadow:5px 5px 0 var(--accent)}
 .entry .eh{grid-column:1/-1;font-weight:900;font-size:20px;letter-spacing:.12em}
-.entry b{font-family:"Zen Old Mincho",serif;font-size:56px;line-height:1;color:#ffd9cf}
+.entry b{font-family:"BIZ UDPGothic",sans-serif;font-weight:700;font-size:56px;line-height:1;color:#ffd9cf}
 .entry span:last-child{font-size:16px;line-height:1.5;color:#ece6da;padding-bottom:4px}
 .chaps{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
 .chap{background:var(--card);border:1px solid var(--rule);border-top:6px solid var(--ink);border-radius:10px;padding:14px 18px 16px;display:flex;flex-direction:column;gap:8px;animation:rise .4s both}
 .chh{text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
 .chh .cn{font-size:14px;font-weight:700;letter-spacing:.16em;color:var(--accent)}
-.chh b{font-family:"Zen Old Mincho",serif;font-size:26px;line-height:1.35}
+.chh b{font-family:"BIZ UDPGothic",sans-serif;font-weight:700;font-size:26px;line-height:1.35}
 .chh:hover b{text-decoration:underline;text-underline-offset:4px}
 .chh .cm{font-size:16px;color:var(--ink2)}
 .sbar{display:flex;height:10px;border:1px solid var(--ink);border-radius:5px;overflow:hidden}
@@ -118,7 +118,7 @@ h2{font-family:"Zen Old Mincho",serif;font-size:28px;line-height:1.4;margin:8px 
 .vt{position:relative;background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:12px 14px 12px 20px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:6px;min-height:120px;animation:rise .35s both;transition:transform .12s,box-shadow .12s,border-color .12s}
 .vt::before{content:"";position:absolute;inset:-1px auto -1px -1px;width:7px;background:var(--accent);border-radius:10px 0 0 10px}
 .vt:hover{transform:translateY(-2px);box-shadow:4px 4px 0 var(--ink);border-color:var(--ink)}
-.vn{font-family:"Zen Old Mincho",serif;font-size:22px;line-height:1.25;word-break:keep-all;overflow-wrap:anywhere}
+.vn{font-family:"BIZ UDPGothic",sans-serif;font-weight:700;font-size:22px;line-height:1.25;word-break:keep-all;overflow-wrap:anywhere}
 .vsub{font-size:16px;line-height:1.45;color:var(--ink2)}
 .vm{display:block;height:8px;background:var(--paper2);border:1px solid var(--rule);border-radius:4px;overflow:hidden;margin-top:auto}
 .vm i{display:block;height:100%;background:var(--ink)}
@@ -142,7 +142,7 @@ h2{font-family:"Zen Old Mincho",serif;font-size:28px;line-height:1.4;margin:8px 
 .fpane{position:sticky;top:var(--hd,170px)}
 .flow{background:var(--card);border:1px solid var(--ink);border-radius:12px;overflow:hidden;animation:rise .3s both}
 .fs{background:var(--ink);color:var(--paper);padding:14px 18px;display:flex;flex-direction:column;gap:4px}
-.fs b{font-family:"Zen Old Mincho",serif;font-size:24px;line-height:1.35}
+.fs b{font-family:"BIZ UDPGothic",sans-serif;font-weight:700;font-size:24px;line-height:1.35}
 .fsl{font-size:14px;font-weight:700;letter-spacing:.14em}
 .fs .fsl{color:#ffd9cf}
 .fw{font-size:16px;line-height:1.5;color:#ece6da}
